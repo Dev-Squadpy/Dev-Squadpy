@@ -1,254 +1,164 @@
-<!-- Header Wave -->
+# Hi, I'm Ángel David Núñez 👋
+
 <div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=180&section=header&text=%3C%20Molly%20/%3E&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Frontend%20Developer%20%E2%80%A2%20Product%20Builder%20%E2%80%A2%20Paraguay&descSize=16&descAlignY=60&animation=fadeIn"
-    alt="Header Dev-Squadpy"
-  />
-</div>
 
-<!-- Hero Banner -->
-<div align="center">
-  <a href="https://angmolly.netlify.app/" target="_blank">
-    <img width="100%" src="https://iili.io/C1XGvkl.jpg" alt="Molly Banner" />
-  </a>
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Frontend+Developer+%26+Product+Builder;Building+modern+digital+products;Interactive+experiences+%E2%80%A2+AI+%E2%80%A2+Scalable+apps" alt="Typing SVG" />
 
-<h1 align="center">
-  ¡Hola! Soy Ángel David Núñez
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="Wave" />
-</h1>
-
-<p align="center">
-  <a href="https://angmolly.netlify.app/" target="_blank">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=Frontend+Developer+%26+Product+Builder+%40Dev-Squadpy;Construyendo+interfaces+que+se+sienten+vivas;React+%E2%80%A2+Next.js+%E2%80%A2+Astro+%E2%80%A2+TypeScript;IA+aplicada+al+desarrollo+%26+DevTools;Transformando+ideas+complejas+en+productos+reales"
-      alt="Typing SVG"
-    />
-  </a>
+<p>
+<img src="https://komarev.com/ghpvc/?username=Dev-Squadpy&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Dev-Squadpy?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
 </p>
 
-<!-- Status Badges -->
-<p align="center">
-  <a href="https://angmolly.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-angmolly.netlify.app-6366f1?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" />
-  </a>
-  <img src="https://img.shields.io/badge/Ubicación-Paraguay-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Paraguay" />
-  <img src="https://img.shields.io/badge/Experiencia-3%2B%20años-10b981?style=for-the-badge&logo=codeforces&logoColor=white" alt="3+ años" />
-  <img src="https://komarev.com/ghpvc/?username=Dev-Squadpy&label=Vistas&color=6366f1&style=for-the-badge" alt="Profile Views" />
-</p>
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d406.gif" width="400" alt="coding gif" />
+
+</div>
 
 ---
 
-## 🚀 Sobre Mí
+## 🧠 About Me
+
+I'm a **Paraguayan frontend developer & product builder** with 3+ years of experience creating modern, interactive and scalable web products — where **design, engineering, performance and UX** meet.
+
+Currently diving deep into **applied AI, automation and cybersecurity**, with a clear goal: grow into an international software engineering career.
+
+```typescript
+const angel = {
+  name: "Ángel David Núñez",
+  role: "Frontend Developer & Product Builder",
+  location: "Paraguay 🇵🇾 → 🌍",
+  focus: ["Digital Products", "Interactive UI", "AI Integration"],
+  currentlyExploring: ["Applied AI", "Automation", "Cybersecurity"],
+  mascot: "Molly 🐾",
+  mission: "Build tech products that solve real problems"
+};
+```
+
+---
+
+## 🛠️ Tech Stack
 
 <table>
-  <tr>
-    <td valign="top" width="68%">
-      <p>
-        Diseño y construyo <strong>interfaces que se sienten vivas</strong>, donde el diseño y la ingeniería de software trabajan juntos para crear experiencias memorables, rápidas y centradas en el usuario.
-      </p>
-      <ul>
-        <li>💻 <strong>Enfoque actual:</strong> Arquitectura Frontend con <strong>React, Next.js, Astro y TypeScript</strong>, animaciones fluidas y productos web escalables.</li>
-        <li>🛠️ <strong>Lo que construyo:</strong> Aplicaciones web, utilidades de productividad para devs (<em>DevTools</em>) y extensiones de <strong>VS Code</strong>.</li>
-        <li>🤖 <strong>Explorando:</strong> IA aplicada al flujo de desarrollo (LangChain, OpenAI/Anthropic APIs), automatización (n8n) y ciberseguridad.</li>
-        <li>🎯 <strong>Meta:</strong> Seguir materializando ideas con impacto real y consolidarme en ingeniería informática a nivel internacional.</li>
-        <li>🐱 <strong>Dato clave:</strong> Programando acompañado por <strong>Molly</strong> durmiendo en mis piernas (<em>apoyo psicológico, cero molestia</em>).</li>
-      </ul>
-      <p>
-        <code>#Curiosidad</code> &nbsp;•&nbsp; <code>#Builder</code> &nbsp;•&nbsp; <code>#ProductFirst</code> &nbsp;•&nbsp; <code>#DesignDriven</code>
-      </p>
-    </td>
-    <td align="center" valign="middle" width="32%">
-      <img src="https://iili.io/C3SqT37.png" width="220" alt="Molly Dev Mascot" />
-    </td>
-  </tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Astro-FF5D01?logo=astro&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>Motion & 3D</b></td>
+<td>
+<img src="https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=black" />
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-000000?logo=three.js&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>Data & APIs</b></td>
+<td>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic-191919?logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>Cloud & DevOps</b></td>
+<td>
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" />
+</td>
+</tr>
 </table>
 
 ---
 
-## 🌐 Conecta Conmigo
+## 🎯 Professional Focus
 
-<p align="center">
-  <a href="https://angmolly.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio_Web-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/%C3%A1ngel-n%C3%BA%C3%B1ez-8620b3274/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/angelnunezdev?igsh=MTJ0MGh2ZGF6bTVjag==" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@angelnunezdev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://discord.com/users/angel_dev05" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-angel__dev05-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://linktr.ee/AngelNunez_Dev" target="_blank">
-    <img src="https://img.shields.io/badge/Linktree-AngelNunez__Dev-43E55E?style=for-the-badge&logo=linktree&logoColor=0F172A" alt="Linktree" />
-  </a>
-  <a href="mailto:angeldavids052007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-angeldavids052007-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+> Build tech products that solve **real problems** — combining **creativity, design, artificial intelligence and software engineering**.
+
+- 🎨 **Interfaces that feel alive** — interactive, animated, memorable
+- ⚡ **Performance-first** — fast, scalable, production-ready
+- 🤖 **AI-powered products** — intelligent features that create real value
+- 🌎 **Global mindset** — built in Paraguay, aiming for the world
 
 ---
 
-## ⚡ Proyectos Destacados
+## 🐾 Meet Molly — My Brand Mascot
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 MollyBot Inline Image Editor</h3>
-      <p>Extensión de <strong>VS Code</strong> que detecta imágenes en el código y abre un panel visual WebView para ajustar tamaño, bordes, sombras y filtros, actualizando automáticamente las reglas en HTML o CSS.</p>
-      <p>
-        <code>TypeScript</code> <code>VS Code API</code> <code>WebView</code>
-      </p>
-      <p>
-        <a href="https://github.com/Dev-Squadpy/MollyBot_extension" target="_blank">📦 Repositorio</a> &nbsp;•&nbsp;
-        <a href="https://mollyextension.netlify.app/" target="_blank">🚀 Demo / Web</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧰 DevTools AI Studio</h3>
-      <p>Plataforma de productividad para diseño y desarrollo web: generadores de layouts, sombras y animaciones, conversores de unidades, minificador/formateador de código y utilidades de accesibilidad.</p>
-      <p>
-        <code>React</code> <code>TypeScript</code> <code>JavaScript</code>
-      </p>
-      <p>
-        <a href="https://github.com/Dev-Squadpy/DevTools" target="_blank">📦 Repositorio</a> &nbsp;•&nbsp;
-        <a href="https://devtoolsmolly.netlify.app/" target="_blank">🚀 Demo en vivo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 Clinic Nuvica</h3>
-      <p>Sitio web moderno para clínica médica con secciones de departamentos, directorio médico, reserva de citas, preguntas frecuentes interactivas y contacto directo por WhatsApp.</p>
-      <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
-      </p>
-      <p>
-        <a href="https://github.com/Dev-Squadpy/clinic" target="_blank">📦 Repositorio</a> &nbsp;•&nbsp;
-        <a href="https://clinicnuvica.netlify.app/" target="_blank">🚀 Demo en vivo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Garmendia Experience</h3>
-      <p>Experiencia web visual e interactiva tributo a Germán Garmendia, enfocada en narrativa visual, transiciones dinámicas y animaciones de alto impacto.</p>
-      <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>GSAP</code>
-      </p>
-      <p>
-        <a href="https://github.com/Dev-Squadpy/garmendia-experience" target="_blank">📦 Repositorio</a> &nbsp;•&nbsp;
-        <a href="https://germangarmendia.netlify.app/" target="_blank">🚀 Demo en vivo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏋️ FITTEX Gym & PintorJN Portfolio</h3>
-      <p>Landing pages y portafolios de marca con foco en jerarquía visual, diseño responsivo y rendimiento de carga ultrarrápido.</p>
-      <p>
-        <code>TypeScript</code> <code>CSS3</code> <code>Responsive UI</code>
-      </p>
-      <p>
-        <a href="https://fittex-gym.netlify.app/" target="_blank">🚀 FITTEX Gym</a> &nbsp;•&nbsp;
-        <a href="https://jnpintura.netlify.app/" target="_blank">🚀 PintorJN</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛍️ Hazuna E-commerce</h3>
-      <p>Tienda virtual de ropa diseñada con arquitectura modular en TypeScript, enfocada en navegación clara y experiencia de compra moderna.</p>
-      <p>
-        <code>TypeScript</code> <code>Frontend</code> <code>E-commerce</code>
-      </p>
-      <p>
-        <a href="https://github.com/Dev-Squadpy/hazuna-ecommerce" target="_blank">📦 Repositorio</a> &nbsp;•&nbsp;
-        <a href="https://angmolly.netlify.app/" target="_blank">🌐 Ver más en Portfolio</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="180" alt="Molly the mascot" />
+<p><i>Molly 🐶 — the face of the brand. Curious, loyal, always building.</i></p>
+</div>
 
 ---
 
-## 🛠️ Arsenal Técnico
+## 📊 GitHub Stats
 
 <div align="center">
 
-#### 🎨 Arquitectura Frontend & Motion
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,ts,tailwind,js,html,css&theme=dark" alt="Frontend Stack" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-</p>
-
-#### ⚙️ Backend, Datos & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,bun,py,fastapi,express,postgres,mongodb,redis,graphql&theme=dark" alt="Backend Stack" />
-</p>
-
-#### 🤖 IA Aplicada & Automatización
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic_APIs-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
-
-#### ☁️ DevOps, Cloud & Herramientas
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,aws,firebase,vercel,netlify,githubactions,git,github,vscode,figma&theme=dark" alt="DevOps & Tools" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Dev-Squadpy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" height="160" alt="GitHub stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-Squadpy&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" height="160" alt="GitHub streak" />
+<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Squadpy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="150" alt="Top languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dev-Squadpy&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity graph" />
 
 </div>
 
 ---
 
-## 📊 Actividad en GitHub
+## 🌐 Find Me Around the Web
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dev-Squadpy&theme=tokyonight" alt="GitHub Profile Details" />
-</div>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dev-Squadpy&theme=tokyonight" alt="Repos per Language" />
-      </td>
-      <td align="center">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Dev-Squadpy&theme=tokyonight&utcOffset=-3" alt="Productive Time (Paraguay UTC-3)" />
-      </td>
-    </tr>
-  </table>
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=A78BFA)](https://your-portfolio-link)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dev-Squadpy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin)
+[![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/your-linktree)
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-Squadpy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
 <div align="center">
 
-### 💭 Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&lines=Design+%C3%97+Engineering+%C3%97+AI;Building+products+that+matter+%F0%9F%9A%80" alt="footer typing" />
 
-<br /><br />
-
-<img src="https://iili.io/C381N8g.png" width="140" alt="Wall-E" />
-
-<p>
-  <strong>&lt; Molly /&gt; • Hecho con código, diseño y café por <a href="https://github.com/Dev-Squadpy">@Dev-Squadpy</a></strong>
-</p>
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:312e81,100:0f172a&height=100&section=footer"
-  alt="Footer Wave"
-/>
+**⭐ From [Dev-Squadpy](https://github.com/Dev-Squadpy) with ❤️ — Paraguay 🇵🇾**
 
 </div>
