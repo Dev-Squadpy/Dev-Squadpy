@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Frontend+Developer+%26+Product+Builder;Building+modern+digital+products;Interactive+experiences+%E2%80%A2+AI+%E2%80%A2+Scalable+apps" alt="Typing SVG" />
 
+<img src="./assets/chibi-dance.gif" width="170" alt="Molly dancing" />
+
 <p>
 <img src="https://komarev.com/ghpvc/?username=Dev-Squadpy&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Dev-Squadpy?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
@@ -122,8 +124,10 @@ const angel = {
 ## 🐾 Meet Molly — My Brand Mascot
 
 <div align="center">
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="180" alt="Molly the mascot" />
-<p><i>Molly 🐶 — the face of the brand. Curious, loyal, always building.</i></p>
+<img src="./assets/molly-talk.gif" width="230" alt="Molly talking" />
+<p><i>Molly 🐾 — the face of the brand. She approves every commit.</i></p>
+<img src="./assets/chibi-idle.gif" width="150" alt="Molly vibing" />
+<p><i>Chibi Molly — patiently waiting for the CI to pass.</i></p>
 </div>
 
 ---
@@ -150,6 +154,8 @@ const angel = {
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dev-Squadpy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin)
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/your-linktree)
+
+<img src="./assets/badge-vibe.gif" width="120" alt="Molly badge vibing" />
 
 </div>
 
