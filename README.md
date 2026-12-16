@@ -44,8 +44,9 @@
 
 <br>
 <br>
-
+<div align="justify">
 I'm a developer from Paraguay who loves building useful digital products, beautiful interfaces and memorable experiences. I'm interested in the intersection of design, software engineering and artificial intelligence — and in making technology feel a little more human.
+</div>
 
 ```yaml
 profile:
