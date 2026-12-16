@@ -1,11 +1,5 @@
 <!-- Siamese Developer — cyberpunk terminal README -->
 
-<div align="center">
-
-<img src="https://iili.io/ouLMf0G.png" alt="Welcome" width="65%" />
-<br />
-<sub>MY LITTLE CORNER OF THE INTERNET</sub>
-<br /><br />
 
 <img src="https://iili.io/ouLWCtS.png" alt="Hi, I'm Ángel David — Siamese cyberpunk developer" width="100%" />
 
