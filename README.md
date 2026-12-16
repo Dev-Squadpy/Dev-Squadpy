@@ -42,6 +42,9 @@
 <img src="https://iili.io/oAR1FBn.png" alt="About me" width="55%" />
 </div>
 
+<br>
+<br>
+
 I'm a developer from Paraguay who loves building useful digital products, beautiful interfaces and memorable experiences. I'm interested in the intersection of design, software engineering and artificial intelligence — and in making technology feel a little more human.
 
 ```yaml
