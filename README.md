@@ -44,6 +44,13 @@
 
 <br>
 <br>
+
+<img src="https://media.tenor.com/36y7ERdf9rsAAAAj/persona-5.gif" width=390 align="left">
+<div align="center">
+
+**Who Am I?**
+</div>
+
 <div align="justify">
 I'm a developer from Paraguay who loves building useful digital products, beautiful interfaces and memorable experiences. I'm interested in the intersection of design, software engineering and artificial intelligence — and in making technology feel a little more human.
 </div>
