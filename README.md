@@ -83,10 +83,10 @@ profile:
       <img src="./assets/images/Stack.svg">
       </br>
       </br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,kotlin,rust" /><br>
-      <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind,bootstrap" /><br>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,claude,postman,git" /><br>
-      <img src="https://skillicons.dev/icons?i=supabase,github,figma,vercel,androidstudio,c++" /><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust" /><br>
+      <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind" /><br>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,github,git" /><br>
+      <img src="https://skillicons.dev/icons?i=supabase,github,vercel,androidstudio,c++" /><br>
     </td>
     <!---->
     <td valign="top" width="55%">
