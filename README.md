@@ -45,7 +45,7 @@
 <br>
 <br>
 
-<img src="https://media.tenor.com/36y7ERdf9rsAAAAj/persona-5.gif" width=390 align="left">
+<img src="https://media.tenor.com/O1WGJgLawBkAAAAM/siamese-cat-siamese.gif" width=390 align="left">
 <div align="center">
 
 **Who Am I?**
