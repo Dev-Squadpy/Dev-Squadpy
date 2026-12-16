@@ -57,9 +57,7 @@ profile:
 
 <img src="./assets/molly-talk.gif" width="180" alt="Molly talking" />
 
-<sub>Molly supervises every commit. Approval rate: treats-dependent.</sub>
 
----
 
 <a id="tech-stack"></a>
 
