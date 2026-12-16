@@ -74,7 +74,7 @@ profile:
 <a id="tech-stack"></a>
 
 <div align="center">
-<img src="https://iili.io/ouLVATN.png" alt="Tech stack" width="55%" />
+<img src="https://iili.io/oARW811.png" alt="Tech stack" width="55%" />
 <br /><br />
 <img src="https://iili.io/ouLWFSf.png" alt="Anime Siamese developer technology inventory" width="100%" />
 </div>
