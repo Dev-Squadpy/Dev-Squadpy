@@ -10,21 +10,21 @@
   <!-- Instagram -->
   <a href="https://instagram.com/molly.of.code/" target="_blank">
     <img width="130px" 
-          src="https://img.shields.io/badge/Pinterest-FF0000?style=for-the-badge&logo=Pinterest&logoColor=white" 
-          alt="Pinterest"
-          title="My Pinterest"/>
+          src="https://img.shields.io/badge/Pinterest-0000?style=for-the-badge&logo=Pinterest&logoColor=white" 
+          alt="Instagram"
+          title="My Instagram"/>
   </a>
   <!-- Linkedin -->
   <a href="https://www.linkedin.com/in/ángel-núñez-8620b3274/" target="_blank">
     <img width="100px" 
-          src="https://img.shields.io/badge/Linkedin-FF0000?style=for-the-badge&logo=linkedin&logoColor=white" 
+          src="https://img.shields.io/badge/Linkedin-0000?style=for-the-badge&logo=linkedin&logoColor=white" 
           alt="Linkedin"
           title="My Linkedin"/>
   </a>
   <!-- GMail  -->
   <a href="https://mail.google.com/mail/?view=cm&to=angeldavids052007@gmail.com" target="_blank">
     <img width="97px" 
-          src="https://img.shields.io/badge/Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" 
+          src="https://img.shields.io/badge/Gmail-0000?style=for-the-badge&logo=gmail&logoColor=white" 
           alt="E-mail"
           title="My E-mail"/>
   </a>
