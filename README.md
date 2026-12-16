@@ -80,7 +80,7 @@ profile:
   <tr>
     <!-- Skills Left -->
     <td valign="top" width="45%">
-      <img src="./assets/images/Stack.svg">
+      <img src="/siamese-stack.svg">
       </br>
       </br>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust" /><br>
