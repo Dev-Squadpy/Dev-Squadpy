@@ -101,19 +101,7 @@ profile:
 
 <a id="the-lab"></a>
 
-## 🧪 The Lab — `~/projects`
 
-A little workshop for experiments, ambitious ideas and things worth building.
-
-| Project | Concept |
-| --- | --- |
-| 🌐 **Browser** | A fast, customizable browsing experience. |
-| 🎧 **Music App** | A personalized listening experience with AI and expressive interfaces. |
-| 🛰️ **Emergency Tools** | Offline-friendly technology for preparedness and assistance. |
-
-<!-- Add verified GitHub repository links, project screenshots and real development status here. -->
-
----
 
 <a id="current-focus"></a>
 
