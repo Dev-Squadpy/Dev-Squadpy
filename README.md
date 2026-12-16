@@ -6,7 +6,8 @@
 
 <br />
 
-  <!-- Pinterest -->
+ <div align="center">
+  <!-- Instagram -->
   <a href="https://instagram.com/molly.of.code/" target="_blank">
     <img width="130px" 
           src="https://img.shields.io/badge/Pinterest-FF0000?style=for-the-badge&logo=Pinterest&logoColor=white" 
@@ -27,7 +28,7 @@
           alt="E-mail"
           title="My E-mail"/>
   </a>
-
+ </div>
 </div>
 </br>
 
