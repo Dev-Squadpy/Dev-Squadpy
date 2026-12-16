@@ -3,13 +3,6 @@
 
 <img src="https://iili.io/ouLWCtS.png" alt="Hi, I'm Ángel David — Siamese cyberpunk developer" width="100%" />
 
-<h3>Ángel David Núñez</h3>
-
-<p>Frontend Developer &amp; Product Builder · Paraguay 🇵🇾</p>
-
-<p><em>Designing experiences. Building ideas. Always improving.</em></p>
-
-<img src="./assets/chibi-dance.gif" width="150" alt="Molly dancing" />
 
 <br />
 
