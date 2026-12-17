@@ -90,7 +90,7 @@ profile:
     </td>
     <!---->
     <td valign="top" width="55%">
-      <img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=glauedson&repo=lembra-plus-note-app&theme=dark&bg_color=FF1001&title_color=e0fbfc&text_color=000000&hide_border=true&description_lines_count=7&icon_color=ffffff&cache_seconds=86400" />
+      <img src="https://iili.io/oAbZnM7.png" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Dev-Squadpy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
     </td>
