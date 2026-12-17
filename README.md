@@ -70,7 +70,7 @@ profile:
 <img src="./assets/molly-talk.gif" width="180" alt="Molly talking" />
 
 </div>
-
+<br>
 <a id="tech-stack"></a>
 
 <div align="center">
