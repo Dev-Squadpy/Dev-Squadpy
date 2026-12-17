@@ -95,7 +95,9 @@ profile:
     <td valign="top" width="55%">
       <img src="https://iili.io/oAbZnM7.png" />
       <br>
-      [![GitHub Streak](https://streak-stats.demolab.com?user=Dev-Squadpy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=Dev-Squadpy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+      </a>
     </td>
   </tr>
 </table>
