@@ -71,35 +71,42 @@ profile:
 
 </div>
 <br>
+
 <a id="tech-stack"></a>
 
 <div align="center">
-<img src="https://iili.io/oARW811.png" alt="Tech stack" width="55%" />
-<br /><br />
+  <img src="https://iili.io/oARW811.png" alt="Tech stack" width="55%" />
+</div>
+
+<br><br>
+
 <table align="center">
   <tr>
     <!-- Skills Left -->
     <td valign="top" width="45%">
-      <img src="/siamese-stack.svg">
-      </br>
-      </br>
+      <img src="/siamese-stack.svg" />
+      <br><br>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust" /><br>
       <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind" /><br>
       <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,github,git" /><br>
       <img src="https://skillicons.dev/icons?i=supabase,github,vercel,androidstudio,c++" /><br>
     </td>
-    <!---->
+    <!-- Skills Right -->
     <td valign="top" width="55%">
       <img src="https://iili.io/oAbZnM7.png" />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Dev-Squadpy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+      <br>
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=Dev-Squadpy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+      </a>
     </td>
   </tr>
-</div>
-</tr>
-</div>
-
-
+</table>
 
 <br><br>
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
+
+<!-- Daily Quote -->
+<div align="center">
+  <a href="https://github.com/piyushsuthar/github-readme-quotes">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Quote" />
+  </a>
+</div>
