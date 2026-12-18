@@ -89,7 +89,7 @@ profile:
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust" /><br>
       <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind" /><br>
       <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,github,git" /><br>
-      <img src="https://skillicons.dev/icons?i=supabase,mongodb,vercel,androidstudio,c++" /><br>
+      <img src="https://skillicons.dev/icons?i=supabase,mongodb,vercel,androidstudio,c ++" /><br>
     </td>
     <!-- Skills Right -->
     <td valign="top" width="55%">
