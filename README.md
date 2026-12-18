@@ -87,9 +87,9 @@ profile:
       <img src="/siamese-stack.svg" />
       <br><br>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust" /><br>
-      <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind" /><br>
+      <img src="https://skillicons.dev/icons?i=python,electron,nodejs,express,tailwind" /><br>
       <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,github,git" /><br>
-      <img src="https://skillicons.dev/icons?i=supabase,mongodb,vercel,androidstudio,c++" /><br>
+      <img src="https://skillicons.dev/icons?i=supabase,mongodb,vercel,docker,react" /><br>
     </td>
     <!-- Skills Right -->
     <td valign="top" width="55%">
