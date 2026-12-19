@@ -17,7 +17,7 @@
   <!-- Linkedin -->
   <a href="https://www.linkedin.com/in/ángel-núñez-8620b3274/" target="_blank">
     <img width="100px" 
-          src="https://img.shields.io/badge/Linkedin-0000?style=for-the-badge&logo=linkedin&logoColor=white" 
+          src="https://img.shields.io/badge/Linkedin-0000?style=for-the-badge&logo=Linkedin&logoColor=white" 
           alt="Linkedin"
           title="My Linkedin"/>
   </a>
