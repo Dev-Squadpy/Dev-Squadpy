@@ -1,7 +1,7 @@
 <!-- Siamese Developer — cyberpunk terminal README -->
 
 
-<img src="https://iili.io/ouLWCtS.png" alt="Hi, I'm Ángel David — Siamese cyberpunk developer" width="100%" />
+<img src="banner-gato-respiracion.gif" alt="Hi, I'm Ángel David — Siamese cyberpunk developer" width="100%" />
 
 
 <br />
@@ -39,7 +39,7 @@
 <a id="about-me"></a>
 
 <div align="center">
-<img src="https://iili.io/oAR1FBn.png" alt="About me" width="55%" />
+<img src="about-me-entrada.png" alt="About me" width="55%" />
 </div>
 
 <br>
@@ -75,7 +75,7 @@ profile:
 <a id="tech-stack"></a>
 
 <div align="center">
-  <img src="https://iili.io/oARW811.png" alt="Tech stack" width="55%" />
+  <img src="tech-stack-entrada.png" alt="Tech stack" width="55%" />
 </div>
 
 <br><br>
@@ -110,9 +110,13 @@ profile:
 </div>
 
 <p align = "center">
-	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+	<img src = "https://raw.githubusercontent.com/Dev-Squadpy/Dev-Squadpy/output/github-contribution-grid-snake.svg" alt = "Snake Game"/>
 </p>
 <br>
+<table align="center"><tr><td align="center" valign="middle"><img src="/siamese-stack.svg" width="300" alt="Siamese cat" /><br>
+	<img src="https://count.getloli.com/@Dev-Squadpy?theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Moe Counter" />
+</td><td align="center" valign="middle"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Dev-Squadpy" alt="Last.fm recently played" />
+</td></tr></table>
 
 <img src="https://iili.io/oAmfhbI.png" alt="byeeeee" width="100%" />
 
