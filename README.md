@@ -93,7 +93,7 @@ profile:
     </td>
     <!-- Skills Right -->
     <td valign="top" width="55%">
-      <img src="https://iili.io/oAbZnM7.png" />
+      <img src="/byeeee.png" />
       <br>
       <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Dev-Squadpy&theme=gotham" alt="GitHub Streak" /></a>
     </td>
