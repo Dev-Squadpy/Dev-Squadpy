@@ -113,7 +113,7 @@ profile:
 	<img src = "https://raw.githubusercontent.com/Dev-Squadpy/Dev-Squadpy/output/github-contribution-grid-snake.svg" alt = "Snake Game"/>
 </p>
 <br>
-<table align="center"><tr><td align="center" valign="middle"><img src="/siamese-stack.svg" width="300" alt="Siamese cat" /><br>
+<table align="center"><tr><td align="center" valign="middle"><img src="/byeeee.png" width="300" alt="Siamese cat" /><br>
 	<img src="https://count.getloli.com/@Dev-Squadpy?theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Moe Counter" />
 </td><td align="center" valign="middle"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Dev-Squadpy" alt="Last.fm recently played" />
 </td></tr></table>
